@@ -7,27 +7,29 @@ ideas into simple, impactful products by working closely with users,
 designers, and engineers — curiosity, continuous learning, and clear
 thinking are how I build.
 
+🌐 **[View my portfolio →](https://varun-bhaskar-portfolio.netlify.app)**
+
 ---
 
 ## 🚀 What I'm building
 
-- **Corridor** — *One shared record between a college and its agents.*
+- **[Corridor](https://corridor-demo.netlify.app):** *One shared record between a college and its agents.*
   A live B2B SaaS trust/compliance portal where colleges and their
   international-recruitment agents share one synced record: public intake →
   onboarding, reference checks, two-sided signed agreements, documents, and
   commission status. *Supabase/Postgres · realtime cross-device sync · RLS.*
 
-- **[Dhara](https://github.com/varunbhaskar31/Dhara)** — *Duolingo, but for
+- **[Dhara](https://github.com/varunbhaskar31/Dhara):** *Duolingo, but for
   using AI safely in legal work.* A gamified (streaks, XP, leaderboard,
   quizzes) daily-reps app teaching Indian advocates & law students to use AI
   safely. *Self-contained static app · PostHog analytics · Supabase auth ·
   Netlify.*
 
-- **Tooti Gullak** — *A gullak that doesn't break.* A fintech concept that
+- **[Tooti Gullak](https://varun-bhaskar-portfolio.netlify.app/projects/tooti-gullak.html):** *A gullak that doesn't break.* A fintech concept that
   auto-skims a few rupees from every gig payout into a savings pot — liquid
   for emergencies, hard to drain on impulse.
 
-- **LifeLoom** — *Because every life deserves a connection.* An eldercare
+- **[LifeLoom](https://varun-bhaskar-portfolio.netlify.app/projects/lifeloom.html):** *Because every life deserves a connection.* An eldercare
   concept pairing a human "Weaver" with an AI companion for lonely hours,
   plus a family wellbeing digest without surveillance.
 
@@ -67,6 +69,7 @@ thinking are how I build.
 
 ## 📫 Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-05122A?logo=netlify&logoColor=white)](https://varun-bhaskar-portfolio.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varun-bhaskar-56aa68148)
 [![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:varunbhaskar31@gmail.com)
 
