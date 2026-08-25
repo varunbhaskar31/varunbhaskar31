@@ -69,9 +69,9 @@ thinking are how I build.
 
 ## 📫 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-05122A?logo=netlify&logoColor=white)](https://varun-bhaskar-portfolio.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varun-bhaskar-56aa68148)
-[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:varunbhaskar31@gmail.com)
+- 🌐 **Portfolio:** [varun-bhaskar-portfolio.netlify.app](https://varun-bhaskar-portfolio.netlify.app)
+- 💼 **LinkedIn:** [in/varun-bhaskar-56aa68148](https://www.linkedin.com/in/varun-bhaskar-56aa68148)
+- ✉️ **Email:** [varunbhaskar31@gmail.com](mailto:varunbhaskar31@gmail.com)
 
 *Outside work you'll find me in the gym, experimenting in the kitchen, or
 writing about product & AI. Always learning. Always building.*
