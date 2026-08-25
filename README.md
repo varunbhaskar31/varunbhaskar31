@@ -4,7 +4,7 @@
 
 Building AI-powered products that solve real user problems. I turn complex
 ideas into simple, impactful products by working closely with users,
-designers, and engineers — curiosity, continuous learning, and clear
+designers, and engineers. Curiosity, continuous learning, and clear
 thinking are how I build.
 
 🌐 **[View my portfolio →](https://varun-bhaskar-portfolio.netlify.app)**
@@ -26,7 +26,7 @@ thinking are how I build.
   Netlify.*
 
 - **[Tooti Gullak](https://varun-bhaskar-portfolio.netlify.app/projects/tooti-gullak.html):** *A gullak that doesn't break.* A fintech concept that
-  auto-skims a few rupees from every gig payout into a savings pot — liquid
+  auto-skims a few rupees from every gig payout into a savings pot, liquid
   for emergencies, hard to drain on impulse.
 
 - **[LifeLoom](https://varun-bhaskar-portfolio.netlify.app/projects/lifeloom.html):** *Because every life deserves a connection.* An eldercare
@@ -47,11 +47,11 @@ thinking are how I build.
 
 ## 💼 Experience
 
-- **Product Manager — Simplify Healthcare** (Dec 2024 – Present)
+- **Product Manager, Simplify Healthcare** (Dec 2024 – Present)
   Built an HPMS API integration automating Medicare plan-submission
   workflows; enhanced core eMS platform modules; ran the full lifecycle
   (requirements → backlog → UAT → release) in Agile + Azure DevOps.
-- **Enterprise Product Solutions — ICICI Bank** (Jun 2022 – Dec 2024)
+- **Enterprise Product Solutions, ICICI Bank** (Jun 2022 – Dec 2024)
   Delivered enterprise financial solutions for global clients; managed a
   ₹310 Cr portfolio with regulatory compliance; drove 23% growth.
 
