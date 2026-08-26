@@ -40,8 +40,8 @@ thinking are how I build.
 - 🏢 **4 yrs** across healthcare tech & enterprise banking
 - 🤖 **1,400+** Medicare plan submissions automated / year
 - 💰 **₹310 Cr** enterprise portfolio managed at ICICI Bank
-- 📈 **23%** portfolio growth driven
-- 🌍 **5** global clients: IKEA · IBM · Philips · Novo Nordisk · Salesforce
+- ⚡ **~40%** faster plan turnaround
+- 🌐 **45+** enterprise clients served
 
 ---
 
