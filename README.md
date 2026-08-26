@@ -48,12 +48,14 @@ thinking are how I build.
 ## 💼 Experience
 
 - **Product Manager, Simplify Healthcare** (Dec 2024 – Present)
-  Built an HPMS API integration automating Medicare plan-submission
-  workflows; enhanced core eMS platform modules; ran the full lifecycle
-  (requirements → backlog → UAT → release) in Agile + Azure DevOps.
+  Led an HPMS API integration automating Medicare plan submissions (1,400+/year,
+  ~40% faster turnaround); owned the full product lifecycle for 12+ eMS features
+  (15+ releases at ~90% on-time delivery); partnered with UnitedHealthcare on
+  60+ shippable user stories (~90% defect-free releases).
 - **Enterprise Product Solutions, ICICI Bank** (Jun 2022 – Dec 2024)
-  Delivered enterprise financial solutions for global clients; managed a
-  ₹310 Cr portfolio with regulatory compliance; drove 23% growth.
+  Managed a ₹310 Cr enterprise portfolio across 45+ MNCs and SMEs driving 23% YoY
+  growth; delivered 15+ custom offerings for marquee clients including IKEA,
+  IBM, Philips, Novo Nordisk, and Salesforce; cut client onboarding turnaround ~30%.
 
 🎓 **MBA**, IIM Kashipur · **BA (Hons) Economics**, University of Delhi
 
@@ -61,9 +63,9 @@ thinking are how I build.
 
 ## 🧰 Toolkit
 
-`Product Strategy` · `0→1 & 1→N` · `Agile/Scrum` · `Stakeholder Management` ·
+`Product Strategy` · `0→1 & 1→N` · `Agile & Scrum` · `Stakeholder Mgmt` ·
 `UAT & Release` · `Azure DevOps` · `Data-driven Decisions` ·
-`API & Systems Integration` · `Supabase/Postgres` · `PostHog` · `Netlify`
+`API & Integration` · `Supabase/Postgres` · `PostHog` · `Netlify`
 
 ---
 
